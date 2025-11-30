@@ -1,0 +1,184 @@
+/* -------------------------------------- */
+/*          DARK THEME GLOBAL             */
+/* -------------------------------------- */
+
+:root {
+  --bg-1: #0d1117;      /* fundo principal */
+  --bg-2: #161b22;      /* containers */
+  --bg-3: #1f2730;      /* cards mais escuros */
+  --text-1: #e6edf3;    /* texto principal */
+  --text-2: #9ba8b3;    /* texto secundário */
+
+  --green: #4ade80;
+  --red: #f87171;
+  --blue: #60a5fa;
+  --yellow: #facc15;
+  --purple: #a78bfa;
+
+  --radius: 12px;
+}
+
+/* Corpo geral */
+body {
+  margin: 0;
+  background: var(--bg-1);
+  color: var(--text-1);
+  font-family: "Inter", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Container principal */
+.container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Links */
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+a:hover {
+  opacity: 0.8;
+}
+
+/* -------------------------------------- */
+/*               HEADER                   */
+/* -------------------------------------- */
+
+header {
+  background: var(--bg-2);
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+nav a {
+  margin-right: 20px;
+  font-weight: 600;
+}
+
+/* -------------------------------------- */
+/*                 CARDS                  */
+/* -------------------------------------- */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.card {
+  flex: 1;
+  background: var(--bg-3);
+  padding: 25px;
+  border-radius: var(--radius);
+  font-size: 20px;
+  font-weight: 600;
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+.entrada { color: var(--green); }
+.saida { color: var(--red); }
+.saldo { color: var(--blue); }
+
+/* -------------------------------------- */
+/*               TABELA                   */
+/* -------------------------------------- */
+
+table {
+  width: 100%;
+  background: var(--bg-2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+th {
+  text-align: left;
+  padding: 14px;
+  background: #1a2027;
+  color: var(--text-1);
+  font-weight: 700;
+}
+
+td {
+  padding: 12px;
+  color: var(--text-2);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+/* Cores de transações */
+.income { color: var(--green); font-weight: 700; }
+.expense { color: var(--red); font-weight: 700; }
+
+/* -------------------------------------- */
+/*                BOTÕES                  */
+/* -------------------------------------- */
+
+button {
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+.btn-warning {
+  background: var(--yellow);
+  color: #222;
+}
+
+.btn-danger {
+  background: var(--red);
+  color: white;
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: white;
+}
+
+/* -------------------------------------- */
+/*           FORMULÁRIO                   */
+/* -------------------------------------- */
+
+form {
+  background: var(--bg-2);
+  padding: 25px;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 400px;
+  box-shadow: 0px 4px 25px rgba(0,0,0,0.25);
+}
+
+input, select {
+  background: var(--bg-3);
+  border: none;
+  padding: 10px;
+  border-radius: var(--radius);
+  color: var(--text-1);
+}
+
+input:focus, select:focus {
+  outline: 2px solid var(--blue);
+}

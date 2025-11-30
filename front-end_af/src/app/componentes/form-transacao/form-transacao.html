@@ -1,0 +1,19 @@
+<h2>{{ id ? 'Editar Transação' : 'Nova Transação' }}</h2>
+
+<form (ngSubmit)="salvar()">
+
+  <input type="text" placeholder="Título" [(ngModel)]="transacao.title" name="title" required />
+
+  <input type="number" placeholder="Valor" [(ngModel)]="transacao.amount" name="amount" required />
+
+  <select [(ngModel)]="transacao.type" name="type">
+    <option value="income">Entrada</option>
+    <option value="expense">Saída</option>
+  </select>
+
+  <input type="text" placeholder="Categoria" [(ngModel)]="transacao.category" name="category" />
+
+  <input type="date" [(ngModel)]="transacao.date" name="date" />
+
+  <button type="submit" class="btn-primary">{{ id ? 'Atualizar' : 'Salvar' }}</button>
+</form>

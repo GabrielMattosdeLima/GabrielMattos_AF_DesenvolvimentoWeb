@@ -1,0 +1,31 @@
+<h2>Transações</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Título</th>
+      <th>Valor</th>
+      <th>Tipo</th>
+      <th>Categoria</th>
+      <th>Data</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let t of transacoes">
+      <td>{{ t.title }}</td>
+      <td>R$ {{ t.amount }}</td>
+      <td [class.income]="t.type=='income'" [class.expense]="t.type=='expense'">
+        {{ t.type }}
+      </td>
+      <td>{{ t.category }}</td>
+      <td>{{ t.date | date }}</td>
+
+      <td>
+        <button class="btn-warning" (click)="editar(t)">Editar</button>
+        <button class="btn-danger" (click)="excluir(t._id)">Excluir</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

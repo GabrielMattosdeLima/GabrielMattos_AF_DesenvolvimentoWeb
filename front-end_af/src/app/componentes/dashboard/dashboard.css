@@ -1,0 +1,15 @@
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.entrada { background: #4caf50; }
+.saida   { background: #e53935; }
+.saldo   { background: #1e88e5; }
